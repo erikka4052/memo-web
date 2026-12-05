@@ -5,5 +5,6 @@ RUN unzip /tmp/xray.zip -d /tmp/xray && mv /tmp/xray/xray /usr/bin/gateway && ch
 COPY nginx.conf /etc/nginx/nginx.conf
 COPY homepage.html /www/index.html
 COPY entrypoint.sh /entrypoint.sh
-RUN chmod +x /entrypoint.sh && mkdir -p /var/log/nginx /var/lib/nginx/tmp/client_body /var/lib/nginx/tmp/proxy /var/lib/nginx/tmp/fastcgi /var/lib/nginx/tmp/uwsgi /var/lib/nginx/tmp/scgi
+RUN chmod +x /entrypoint.sh
+EXPOSE 8080
 CMD ["/bin/sh", "/entrypoint.sh"]
