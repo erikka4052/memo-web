@@ -27,3 +27,4 @@ jobs:
           tags: |
             ghcr.io/${{ github.repository }}:latest
             ${{ secrets.DOCKERHUB_USERNAME }}/memo-web:latest
+            ${{ secrets.DOCKERHUB_USERNAME }}/memo-web:v2
