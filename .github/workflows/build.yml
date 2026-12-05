@@ -25,4 +25,4 @@ jobs:
           context: .
           push: true
           tags: |
-            ${{ secrets.DOCKERHUB_USERNAME }}/memo-web:v3
+            ${{ secrets.DOCKERHUB_USERNAME }}/memo-web:v4
