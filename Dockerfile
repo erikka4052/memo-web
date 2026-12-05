@@ -1,5 +1,3 @@
 FROM nginx:alpine
-COPY nginx.conf /etc/nginx/nginx.conf
-COPY homepage.html /www/index.html
-EXPOSE 8080
-CMD ["nginx", "-g", "daemon off;"]
+COPY homepage.html /usr/share/nginx/html/index.html
+EXPOSE 80
