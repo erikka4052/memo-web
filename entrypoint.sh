@@ -4,8 +4,8 @@ if [ -z "$UUID" ]; then
   echo "UUID env var is required" >&2
   exit 1
 fi
-mkdir -p /etc/gateway /run /var/log/nginx /var/lib/nginx/tmp/client_body /var/lib/nginx/tmp/proxy /var/lib/nginx/tmp/fastcgi /var/lib/nginx/tmp/uwsgi /var/lib/nginx/tmp/scgi
-cat > /etc/gateway/config.json <<EOF
+mkdir -p /tmp/gateway /tmp/nginx-tmp/client_body /tmp/nginx-tmp/proxy /tmp/nginx-tmp/fastcgi /tmp/nginx-tmp/uwsgi /tmp/nginx-tmp/scgi
+cat > /tmp/gateway/config.json <<EOF
 {
   "log": { "loglevel": "warning" },
   "inbounds": [
@@ -22,4 +22,4 @@ cat > /etc/gateway/config.json <<EOF
 EOF
 /usr/sbin/nginx -t -c /etc/nginx/nginx.conf
 /usr/sbin/nginx -c /etc/nginx/nginx.conf
-exec /usr/bin/gateway -config /etc/gateway/config.json
+exec /usr/bin/gateway -config /tmp/gateway/config.json
