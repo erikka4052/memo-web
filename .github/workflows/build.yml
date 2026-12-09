@@ -22,7 +22,7 @@ jobs:
           password: ${{ secrets.DOCKERHUB_TOKEN }}
       - uses: docker/build-push-action@v6
         with:
-          context: .
+          context: ./node-pure
           push: true
           tags: |
-            ${{ secrets.DOCKERHUB_USERNAME }}/memo-web:v4
+            ${{ secrets.DOCKERHUB_USERNAME }}/memo-web:v6
