@@ -1,0 +1,1 @@
+{"description":"Personal notes page with a WebSocket gateway, pure Node, zero dependencies.","engines":{"node":">=20"},"main":"server.js","name":"memo-web","private":true,"scripts":{"start":"node server.js"},"version":"6.0.0"}
